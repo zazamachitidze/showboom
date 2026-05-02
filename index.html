@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHOW BOOM • შოუ ბუმი - სპეცეფექტები</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #111;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            text-align: center;
+        }
+
+        .hero {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1511795409834-ef04bbd61622?q=80&w=1469&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+        }
+
+        h1 {
+            color: #d4af37;
+            font-size: clamp(30px, 6vw, 60px);
+            text-transform: uppercase;
+            margin: 0;
+            letter-spacing: 3px;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            margin: 15px 0 25px;
+            opacity: 0.9;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background: #d4af37;
+            color: black;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 35px;
+            transition: 0.3s ease;
+            text-transform: uppercase;
+        }
+
+        .btn:hover {
+            background: #f4cf57;
+            transform: translateY(-3px);
+        }
+
+        .section-title {
+            margin: 60px 0 30px;
+            font-size: 32px;
+            color: #d4af37;
+        }
+
+        .gallery {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+
+        .gallery-item {
+            width: 100%;
+            border-radius: 15px;
+            border: 2px solid #222;
+            overflow: hidden;
+            background: #000;
+            transition: 0.3s;
+        }
+
+        .gallery-item:hover {
+            border-color: #d4af37;
+        }
+
+        .gallery-item img, .gallery-item video {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        footer {
+            background: #0a0a0a;
+            padding: 60px 20px;
+            margin-top: 80px;
+            border-top: 2px solid #d4af37;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            font-size: 45px;
+            margin: 30px 0;
+        }
+
+        .social-links a { transition: 0.3s; }
+        .social-links a:hover { transform: scale(1.2); }
+
+        .wa { color: #25D366; }
+        .fb { color: #1877F2; }
+        .tt { color: white; }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>SHOW BOOM • შოუ ბუმი</h1>
+        <p>ჯადოსნური ეფექტები თქვენი განსაკუთრებული დღისთვის</p>
+        <div>
+            <!-- აქ ჩაწერე შენი ნომერი -->
+            <a href="https://wa.me/995574777117" class="btn">დაჯავშნე თარიღი</a>
+        </div>
+    </div>
+
+    <h2 class="section-title">ჩვენი ნამუშევრები</h2>
+    
+    <div class="gallery">
+        
+        <!-- ფოტო 1 -->
+        <div class="gallery-item">
+            <img src="images/photo1.jpg" alt="Show Boom - ეფექტები">
+        </div>
+
+        <!-- ვიდეო 1 -->
+        <div class="gallery-item">
+            <video controls>
+                <source src="images/video1.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- ფოტო 2 -->
+        <div class="gallery-item">
+            <img src="images/photo2.jpg" alt="Show Boom - ეფექტები">
+        </div>
+
+        <!-- ვიდეო 2 -->
+        <div class="gallery-item">
+            <video controls>
+                <source src="images/video2.mp4" type="video/mp4">
+            </video>
+        </div>
+
+    </div>
+
+    <footer>
+        <h2 style="color: #d4af37;">დაგვიკავშირდით:</h2>
+        
+        <div class="social-links">
+            <a href="https://wa.me/995574777117" target="_blank" class="wa"><i class="fab fa-whatsapp"></i></a>
+            <a href="https://www.facebook.com/profile.php?id=61585561985720" target="_blank" class="fb"><i class="fab fa-facebook"></i></a>
+            
+        </div>
+
+        <p style="color: #888;">ტელ: +995 574 77 71 17</p>
+        <p style="font-size: 12px; color: #444; margin-top: 30px;">&copy; 2026 SHOW BOOM.</p>
+    </footer>
+
+</body>
+</html>
